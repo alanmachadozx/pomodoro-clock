@@ -43,3 +43,7 @@ void timerInterface::pause(){
         timer->start(1000);
     }
 }
+int timerInterface::getFocusProgress() const{
+    int elapsedTime = 1500 - focusTime;
+    return elapsedTime * 500 / 1500;
+}

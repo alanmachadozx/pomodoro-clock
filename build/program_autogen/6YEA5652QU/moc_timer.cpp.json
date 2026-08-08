@@ -17,7 +17,7 @@
                 {
                     "access": "public",
                     "index": 1,
-                    "lineNumber": 33,
+                    "lineNumber": 35,
                     "name": "focus",
                     "returnType": "void"
                 }
@@ -91,6 +91,23 @@
                     "type": "int",
                     "user": false,
                     "virtual": false
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 4,
+                    "lineNumber": 15,
+                    "name": "focusProgress",
+                    "notify": "timeChanged",
+                    "override": false,
+                    "read": "getFocusProgress",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "int",
+                    "user": false,
+                    "virtual": false
                 }
             ],
             "qualifiedClassName": "timerInterface",
@@ -98,7 +115,7 @@
                 {
                     "access": "public",
                     "index": 0,
-                    "lineNumber": 38,
+                    "lineNumber": 39,
                     "name": "timeChanged",
                     "returnType": "void"
                 }

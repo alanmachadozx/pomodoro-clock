@@ -36,6 +36,22 @@
                             "functionName": "horizontalCenter",
                             "line": 34,
                             "message": "Could not find property \"horizontalCenter\"."
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 16,
+                            "durationMicroseconds": 0,
+                            "functionName": "width",
+                            "line": 38,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 35,
+                            "durationMicroseconds": 0,
+                            "functionName": "horizontalCenter",
+                            "line": 44,
+                            "message": ""
                         }
                     ],
                     "filePath": "/home/alan/Documentos/pomodoro-clock/qml/Main.qml"

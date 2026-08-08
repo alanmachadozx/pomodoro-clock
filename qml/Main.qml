@@ -32,12 +32,14 @@ ApplicationWindow {
         text: "Iniciar Foco"
         onClicked: timer.focus()
         anchors.horizontalCenter: parent.horizontalCenter
-        y: 450
+        y: 500
     }
     Rectangle{
-        width: 40
-        height: 50
-        border.color: "#D50048"
-        radius: 10
+        width: timer.focusProgress
+        height: 20
+        color: "#D50048"
+        radius: 7
+        anchors.horizontalCenter: parent.horizontalCenter
+        y: 450
     }
 }
