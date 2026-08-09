@@ -62,7 +62,16 @@ Module {
             lineNumber: 15
             isReadonly: true
         }
-        Signal { name: "timeChanged"; lineNumber: 39 }
-        Method { name: "focus"; lineNumber: 35 }
+        Property {
+            name: "pauseProgress"
+            type: "int"
+            read: "getPauseProgress"
+            notify: "timeChanged"
+            index: 5
+            lineNumber: 16
+            isReadonly: true
+        }
+        Signal { name: "timeChanged"; lineNumber: 42 }
+        Method { name: "focus"; lineNumber: 38 }
     }
 }

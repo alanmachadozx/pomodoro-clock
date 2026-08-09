@@ -13,6 +13,8 @@ class timerInterface : public QObject{
     Q_PROPERTY(int pauseMinutes READ getPauseMinutes NOTIFY timeChanged)
     Q_PROPERTY(int pauseSeconds READ getPauseSeconds NOTIFY timeChanged)
     Q_PROPERTY(int focusProgress READ getFocusProgress NOTIFY timeChanged)
+    Q_PROPERTY(int pauseProgress READ getPauseProgress NOTIFY timeChanged)
+
     public:
 
         //wait only objects type QOBJECT
@@ -30,7 +32,8 @@ class timerInterface : public QObject{
         int getPauseSeconds() const{
             return pauseTime % 60;
         }    
-        int getFocusProgress() const;
+        int getFocusProgress() const; 
+        int getPauseProgress() const;
         //allow start the function on click
         Q_INVOKABLE void focus();
         void pause(); 
@@ -39,8 +42,8 @@ class timerInterface : public QObject{
         void timeChanged();
     
     private:
-        int focusTime = 1500;
-        int pauseTime = 3;
+        int focusTime = 15;
+        int pauseTime = 300;
 
         QTimer *timer = nullptr;
         bool isFocus = true;

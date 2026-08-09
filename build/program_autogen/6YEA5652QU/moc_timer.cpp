@@ -49,7 +49,8 @@ template <> constexpr inline auto timerInterface::qt_create_metaobjectdata<qt_me
         "focusSeconds",
         "pauseMinutes",
         "pauseSeconds",
-        "focusProgress"
+        "focusProgress",
+        "pauseProgress"
     };
 
     QtMocHelpers::UintData qt_methods {
@@ -69,6 +70,8 @@ template <> constexpr inline auto timerInterface::qt_create_metaobjectdata<qt_me
         QtMocHelpers::PropertyData<int>(10, QMetaType::Int, QMC::DefaultPropertyFlags, 0),
         // property 'focusProgress'
         QtMocHelpers::PropertyData<int>(11, QMetaType::Int, QMC::DefaultPropertyFlags, 0),
+        // property 'pauseProgress'
+        QtMocHelpers::PropertyData<int>(12, QMetaType::Int, QMC::DefaultPropertyFlags, 0),
     };
     QtMocHelpers::UintData qt_enums {
     };
@@ -112,6 +115,7 @@ void timerInterface::qt_static_metacall(QObject *_o, QMetaObject::Call _c, int _
         case 2: *reinterpret_cast<int*>(_v) = _t->getPauseMinutes(); break;
         case 3: *reinterpret_cast<int*>(_v) = _t->getPauseSeconds(); break;
         case 4: *reinterpret_cast<int*>(_v) = _t->getFocusProgress(); break;
+        case 5: *reinterpret_cast<int*>(_v) = _t->getPauseProgress(); break;
         default: break;
         }
     }
@@ -149,7 +153,7 @@ int timerInterface::qt_metacall(QMetaObject::Call _c, int _id, void **_a)
             || _c == QMetaObject::ResetProperty || _c == QMetaObject::BindableProperty
             || _c == QMetaObject::RegisterPropertyMetaType) {
         qt_static_metacall(this, _c, _id, _a);
-        _id -= 5;
+        _id -= 6;
     }
     return _id;
 }

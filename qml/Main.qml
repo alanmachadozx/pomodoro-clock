@@ -17,7 +17,7 @@ ApplicationWindow {
         text: {
             let m =  timer.focusMinutes < 10 ? "0" + timer.focusMinutes : timer.focusMinutes;
             let s = timer.focusSeconds < 10 ? "0" + timer.focusSeconds : timer.focusSeconds;
-
+    
             if ( timer.focusMinutes == 0 && timer.focusSeconds == 0) {
                 m =  timer.pauseMinutes < 10 ? "0" + timer.pauseMinutes : timer.pauseMinutes;
                 s = timer.pauseSeconds < 10 ? "0" + timer.pauseSeconds : timer.pauseSeconds; 
@@ -35,7 +35,13 @@ ApplicationWindow {
         y: 500
     }
     Rectangle{
-        width: timer.focusProgress
+        width: {
+            if (timer.focusMinutes == 0 && timer.focusSeconds == 0){
+                return timer.pauseProgress;
+            }else{
+            return timer.focusProgress;
+            }
+        }
         height: 20
         color: "#D50048"
         radius: 7
