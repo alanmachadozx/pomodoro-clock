@@ -20,14 +20,22 @@ Make sure you have the following installed on your machine:
 ## How to Build and Run
 
 1. Clone the repository:
+   ```
    git clone https://github.com/alanmachadozx/pomodoro-clock.git
+   ```
 
-2. Navigate to the project directory:
+3. Navigate to the project directory:
+   ```
    cd pomodoro-clock
+   ```
 
-3. Configure and build the project using CMake:
+4. Configure and build the project using CMake:
+   ```
    cmake -B build -DCMAKE_EXPORT_COMPILE_COMMANDS=ON
    cmake --build build
+   ```
 
-4. Run the application:
+6. Run the application:
+   ```
    ./build/program
+   ```
